@@ -4,7 +4,7 @@ public class Empresa {
 
     String nome;
     String cidade;
-
+     // versão atualizada
     // Método para ler dados
     public void lerDados() {
         Scanner sc = new Scanner(System.in);
